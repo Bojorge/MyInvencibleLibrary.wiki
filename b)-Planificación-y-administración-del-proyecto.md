@@ -35,7 +35,9 @@ Servidor RAID
 
 Cliente
 11) Como usuario quiero poder hacer todas las acciones del servidor referente al manejo de las imagenes
+
 -Baja:
+
 Servidor Library:
 2) Como usuario quiero poder ver las imágenes dentro de la base de datos en un formato de imagen con su respectiva iD
 3) Como usuario quiero poder insertar imágenes en formato Json dentro de la base de datos
