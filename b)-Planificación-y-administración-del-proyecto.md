@@ -16,6 +16,7 @@ c)Cliente:
    11) Como usuario quiero poder hacer todas las acciones del servidor referente al manejo de las imagenes
 
 ● Distribución de historias de usuario por criticalidad
+
 -Alto:
 Servidor Library:
 6) Como usuario quiero pedir datos a la MetaData de la base de datos
