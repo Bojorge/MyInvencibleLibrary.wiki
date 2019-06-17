@@ -39,10 +39,13 @@ Cliente
 -Baja:
 
 Servidor Library:
+
 2) Como usuario quiero poder ver las imágenes dentro de la base de datos en un formato de imagen con su respectiva iD
+
 3) Como usuario quiero poder insertar imágenes en formato Json dentro de la base de datos
 4) Como usuario quiero borrar las imágenes referenciando su respectivo iD dentro de la base de datos
 5) Como usuario quiero poder modificar una imagen citando su iD y un Json con lo que quiero cambiar de esa imagen
+
 Cliente:
 
 10) Insertar imágenes dentro de la base de datos
@@ -66,6 +69,7 @@ Cliente:
 
 
 ● Asignación de tareas a cada miembro del equipo:
+
 Jose Adrían Trejos Salazar:
 -Server Library
 Aaron Retana Salazar:
