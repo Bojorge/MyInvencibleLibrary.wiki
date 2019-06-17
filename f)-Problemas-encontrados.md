@@ -1,1 +1,1 @@
-.
+Se encontraron problemas a la hora de convertir una imagen JPG o PNG a bytes para luego aplicarle el sort binario, entonces se tuvo que tomar otro formato de imagen y a este formato que no es un sort binario sino un sort de números enteros del 0 al 255.
