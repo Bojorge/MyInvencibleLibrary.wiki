@@ -81,3 +81,7 @@ Romario Ramirez Ramirez:
 -My IDE
 Gerom Watson:
 -Base de Datos
+
+ # Archivo Adjunto
+
+[Text](https://docs.google.com/document/d/1gosUry4-7kjbQtjrAeMdI_GnICoDBVeMqyTQXHF_rqw/edit?ts=5d07f447) 
