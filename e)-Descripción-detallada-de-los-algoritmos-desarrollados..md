@@ -1,1 +1,4 @@
-.
+### Huffman
+
+Algoritmo de compresion de datos que funciona de la siguiente manera: hay que crear un arbol binario en el que cada nodo hoja tiene el caracter, junto a sus frecuencias, y de forma consecutiva se van uniendo cada pareja de nodos que menos frecuencia sumen, pasando a crear un nuevo nodo intermedio que contiene dicha suma. Se procede a realizar esta acción hasta que no quedan nodos hoja por unir a ningún nodo superior, y se ha formado el árbol binario.
+Posteriormente,las aristas que unen cada uno de los nodos se nombran con ceros y unos (hijo derecho e izquierdo respectivamente). El código resultante para cada carácter es la lectura, siguiendo la rama, desde la raíz hacia cada carácter de cada una de las etiquetas de las aristas. 
