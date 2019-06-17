@@ -4,4 +4,4 @@ Para el manejo datos, en el proyecto no se podían utilizar, ni listas de C++ ni
 
 ### Arbol binario
 
-La base de datos en el proyecto guarda los datos en un archivo de texto. Antes de guardalos datos la hora de cerrar la BD, se comprimen los archivos usando huffman, el cual, require un arbol binario para guardar la representacion de los simbolos del string de datos. El arbol binario, se convierte en JSon para poderlo guardar en un archivo de texto. 
+La base de datos en el proyecto guarda los datos en un archivo de texto. Antes de guardalos datos la hora de cerrar la BD, se comprimen los archivos usando huffman, el cual, require un arbol binario para guardar la representacion de los simbolos del string de datos. Para guardar el arbol binario en un archivo de texto, se guardan los simbolos, con si frecuencia, ademas de el dato comprimido completo.
