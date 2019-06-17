@@ -10,4 +10,4 @@ Los bloques de datos se dividen en las unidades y en una unidad se escribe la su
 ### XOR
 Para la creacion de la paridad en el RAID 5, despues de deividir los datos en grupos de 3 datos, es neceseasario aplicarle el XOR , o disyunción exclusiva, a los primeros dos grupos, y con el resultado y el tercer dato tambien, para obtener una paridad de los datos. Una disyunción exclusiva solamente es verdadera cuando ambas frases tienen valores diferentes y es falsa si las dos frases son ambas verdaderas o ambas falsas.
 
-![https://drive.google.com/open?id=1tQcqWqyegGfxifRaItVhgwL38RZXG31j](XOR) 
+![https://drive.google.com/open?id=1tQcqWqyegGfxifRaItVhgwL38RZXG31](XOR) 
