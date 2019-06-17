@@ -18,16 +18,21 @@ c)Cliente:
 ● Distribución de historias de usuario por criticalidad
 
 -Alto:
+
 Servidor Library:
+
 6) Como usuario quiero pedir datos a la MetaData de la base de datos
 Servidor RAID:
 9) Como usuario quiero que mediante el RAID 5 se logre la recuperación de los datos en el caso que se borre alguna
+
 -Media:
+
 Servidor Library:
 1) Como usuario quiero ver todos los datos que se almacenan en la base de datos
 Servidor RAID
 7) Como usuario quiero poder leer datos del RAID 5
 8) Como usuario quiero poder escribir datos en el RAID 5
+
 Cliente
 11) Como usuario quiero poder hacer todas las acciones del servidor referente al manejo de las imagenes
 -Baja:
@@ -37,6 +42,7 @@ Servidor Library:
 4) Como usuario quiero borrar las imágenes referenciando su respectivo iD dentro de la base de datos
 5) Como usuario quiero poder modificar una imagen citando su iD y un Json con lo que quiero cambiar de esa imagen
 Cliente:
+
 10) Insertar imágenes dentro de la base de datos
 
 ● Descomposición de cada user story en tareas
